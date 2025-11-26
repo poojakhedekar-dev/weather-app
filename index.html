@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- LEFT — TIME BOX -->
+        <div class="time-box glass">
+            <div id="day" class="big-day"></div>
+            <div id="date" class="big-date"></div>
+            <div id="time" class="big-time"></div><br>
+            <div id="current-location" class="current-location"></div>
+        </div>
+
+        <!-- RIGHT — WEATHER BOX (CURRENT LOCATION) -->
+        <div class="weather-box glass">
+            <img id="weather-icon" class="weather-icon" />
+            <div id="temp" class="temp"></div>
+            <div id="condition" class="condition"></div><br>
+            <div id="location" class="location">Current Location: </div>
+
+            <div class="extra-info">
+                <p id="feels">Feels Like: --°C</p>
+                <p id="humidity">Humidity: --%</p>
+                <p id="wind">Wind: -- km/h</p>
+            </div>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="search-box glass">
+            <input type="text" id="cityInput" placeholder="🔍 Search Weather Of Any City ... " />
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- SEARCH RESULTS -->
+        <div id="search-result" class="glass search-result" style="display:none;">
+            <img id="search-weather-icon" class="weather-icon" />
+            <div id="search-temp" class="temp"></div>
+            <div id="search-condition" class="condition"></div><br>
+            <div id="search-location" class="location"></div><br>
+            <div class="extra-info">
+                <p id="search-feels">Feels Like: --°C</p>
+                <p id="search-humidity">Humidity: --%</p>
+                <p id="search-wind">Wind: -- km/h</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
